@@ -1,32 +1,58 @@
 # Conceptual Overview
-This document is intended for those who are familiar with the game but new to the development team. Welcome! By the end of reading this you should have a high-level overview for your specific task.
+This document is intended for those who are familiar with the game but new to the development team. By the end of reading this you should have a high-level overview for your specific task.
 # Topics
 
-- [[#Design Philosophy]] (For everyone)
-- [[#Codebase]] (For programmers, mostly)
-- 
-
-# Components of a level
-
+- [[#Components of the Game]]
+- [[#Design Philosophy]]
+- [[#Codebase]]
+# Components of the Game
+This covers some of the important parts of the game.
+### Technical Details
+Swordfight!! is made with the Unity Engine because of its ability to export to and support many platforms. The browser version is built using WebGL.
+### What Goes Into a New level
 Every level of Swordfight!! has the following:
 - An enemy with unique abilities and behavior
 - A map and environment fitting the character theme
 - Custom music for the encounter
 - Pixel art sprites for the enemy, healthbar, and environment
 - Higher resolution character art for the level select screen
+
 If you are on the team you are likely involved in at least one of these steps.
+### Scenes
+- The **Start Screen** scene initializes player settings, weapon selection, and leaderboards. The level select on this scene leads to every level in the game, and every level leads back to this screen.
+- Each **Level** is its own individual scene, containing copies of the player and the stage where the opponent(s) is on. It also has management scripts.
+- **DontDestroyOnLoad** is a special type of scene that stays loaded the entire time the game is active, even when switching scenes. This is where many of the game's managers are kept during runtime, including scene change scripts, scripts that remember the player's keybinds, and the leaderboard scripts.
+### Leaderboard
+The leaderboard is an **external service** from danqzq, requiring an internet connection to work properly. Each level has its own unique leaderboard with its own id. Leaderboard entries are uniquely identified with the device they come from, but this identification chain breaks when the game updates. After this, if a player wants to submit a new time with the same name, they must ask us directly to remove their previous entry.
+
+The service has been deprecated for most users, but Swordfight!! should still have support until 2028.
 # Design Philosophy
-Swordfight!! is a game meant to be easy to learn and difficult to master.
+If you have any interest of suggesting or implementing some design change to the game (most likely), this is worth reading.
 
-Swordfight!! is designed to be as widely accessible as possible. Unlike many games, it was made from the beginning to support both keyboard and mouse and touch controls. It is also a browser game, making it easy to get into without needing to download anything. Perhaps most importantly, it is simple and easy to understand.
+By far the strongest aspect of Swordfight!! is that anyone can pick up the game and immediately get into it. When designing new features for the game, we want to make sure this goal does not get obstructed.
+### Tenets
+For the game as it is currently made, these are the core design tenets:
+1. **Swordfight!! is quick to start playing.**\
+	Being a browser game makes Swordfight!! really easy to start playing, without requiring a download to get into. The basic controls are simple and intuitive, and long tutorials are not strictly necessary to understand how to play (everyone skips the tutorial button anyway).
+2. **Swordfight!! is easy to understand but hard to master.**\
+	An extension of being quick to play, but requiring a little more depth created by the apparently simple mechanics. For example, moving on a 2D space may be simple, but the task of managing distance with an opponent requires a bit more active thought.
+3. **Swordfight!! is designed to support multiple input methods.**\
+	Unlike many games, it was made from the beginning to support both keyboard and mouse and touch controls. Many people who play our game are people looking for a mobile game on itch, and we should not neglect that demographic.
+4. **Enemies are on a** (somewhat) **level playing field with players.**\
+	Swordfight!! is meant to feel more like a a series of duels with competent rivals than a stand against some grandiose threat like most "boss battle" games. This rule has been broken before, but in general this means fighting against humanoid opponents is preferred to a giant monster.
 
-This has evidently paid off in ensuring accessibility to a wide audience, but it comes with a unique set of design constraints. These include:
-- **We cannot have any major form of progression** requiring saved game data.
+### Limitations
+These tenets evidently paid off in ensuring accessibility to a wide audience, but it comes with a unique set of design constraints. These include:
+- **We cannot have any major form of progression requiring saved game data.**\
 	Unfortunately, storing save data on browsers is too inconsistent. Data gets cleared every time the game updates or browser data is cleared. On mobile in particular, this data gets removed seemingly by random.
-- We cannot add (too many) new buttons
+- **We cannot add many new buttons**.\
 	This is due to our multiple input methods. One new button on keyboard is not too bad, but on mobile this stacks up quickly.
-- Difficulty must account for other devices
+- **Difficulty must account for other devices**.\
 	Swordfight!! is a lot harder on mobile than it is on PC. It's okay if a level is hard, but when making a new level you should be able to beat it on any platform.
+- **We should not have extensive story or cutscenes.**\
+	This gets in the way of people actually playing the game, and combined with the lack of save data we do not have a reliable way to track story progress. In addition, many of our players (and developers!) do not speak English so this keeps the game more accessible.
+
+Many of these design constraints can be revisited in a more complete version of the game, such as for an App Store or Steam release, but at the moment this is not the main focus of development.
 # Codebase
 This section is intended for anyone directly interfacing with or modifying our scripts.
 
@@ -47,4 +73,5 @@ For example, typically the player character is the only character on "Blue team"
 The weapon class is much like the character class in that it does not do much on its own but is extended by scripts that do.
 Weapons as currently implemented receive two inputs.
 - Directional input, either through the mouse position or joystick
-- Start/End use calls, which represent the start and end of a click or joystick hold
+- **Start/End use calls, which represent the start and end of a click or joystick hold**\
+	This is important to know as this affects how attack patterns are executed. In general, an attack pattern starts with a click beginning and ends with a click ending for a designated weapon.

@@ -38,7 +38,12 @@ You can open the settings with the **⚙︎ Gear Icon** on the top right of the 
 This may have something to do with the game unsuccessfully attempting to reach the leaderboard service. You can try turning off the internet on your device when running the download version of the game to avoid this issue.
 
 ---
-### I'm having some other issue. How can I contact you?
+### I cannot submit a new leaderboard time under my name anymore.
+
+Contact us and we'll remove the old time for you. See below for details.
+
+---
+### I'm having some other issue / How can I contact you?
 
 Leave a comment on the game or join the [Discord](https://discord.gg/DgMHsfBQxG "https://discord.gg/DgMHsfBQxG").
 If you want to send us an email, our address is studio_nineteen@outlook.com, though we don't check this very often.

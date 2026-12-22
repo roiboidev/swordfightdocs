@@ -1,4 +1,5 @@
 # Sprite Asset Reference
+This page is intended for developers creating and working with visual assets (pixel sprites and character portraits).
 ## Pixel Art Sprites
 ### Image Format
 Make sure animations are exported as a **sprite sheet**. In general, make the size of each frame a **multiple of 16** like 16x16, 32x32, 64x64, etc.

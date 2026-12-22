@@ -14,3 +14,4 @@ Welcome to the **Swordfight!! Developer docs**! These documents are intended for
     - [Audio Asset Reference](Developer%20Docs/Audio%20Asset%20Reference.md)
     - [Sprite Asset Reference](Developer%20Docs/Sprite%20Asset%20Reference.md)
     - [Character Stats Reference](Developer%20Docs/Character%20Stats%20Reference.md)
+    - [[Attack Patterns Reference]]

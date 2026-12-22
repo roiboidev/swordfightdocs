@@ -1,0 +1,15 @@
+# Attack Patterns Reference
+The Attack Patterns data structure is used for most of the recently made fights that use the EnemyTest.cs script (it will not be a test eventually).
+
+These are the fields of Attack Pattern objects and what they do.
+
+| Field                       | Description                                                                                                                                                                                                                                                                                                                  |
+| --------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Relative Movement Direction | **X**: Speed in the direction of target<br>**Y**: Speed towards the right relative to target, strafe speed<br>These are **not normalized** so ensure this vector has a magnitude of 1 unless you want enemies moving faster than usual.<br><br>Ex: (1, 0) goes straight forward. (0, 1) strafes in a circle counterclockwise |
+| Weapon                      | The weapon being clicked for the duration of this attack                                                                                                                                                                                                                                                                     |
+| Duration                    | How long (in seconds) the "click" of this attack last for.<br>This is ideally short for melee weapons and longer for ranged weapons or weapons that charge up before activating                                                                                                                                              |
+| Recovery Duration           | How long (in seconds) after the "click" of this attack the enemy stands still for.<br>This is typically 0 unless the attack being used is particularly powerful                                                                                                                                                              |
+| Distance Margin             | Maximum difference from the "Use Distance" of the weapon before the weapon can be used.<br>Enemies automatically use their weapon when within this many units from their target distance                                                                                                                                     |
+| Custom Animation            | Rarely used except in specific instances. Triggers an animation that goes along with the attack pattern, where this field is the name of the animation trigger.<br>This is used to give Todd his blowing cape during the big slash attack                                                                                    |
+
+  

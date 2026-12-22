@@ -1,4 +1,5 @@
 # Audio Asset Reference
+This page is intended for developers creating or working with game audio (music and sounds).
 ### Export Settings
 Audio should be exported with the following settings:
 - Sample Rate: 48kHz

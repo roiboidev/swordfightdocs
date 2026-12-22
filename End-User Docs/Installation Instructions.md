@@ -19,7 +19,7 @@ iOS installs are not supported, but you can still play the game in your browser.
 3. Select the download option with the Windows Icon next to it (file names may vary).
 	![Windows Open](Images/Windows%20Open.png)
 
-4. Open the .zip file in the file explorer and click "**Extract all**."
+4. Open the .zip file in the file explorer and click "**Extract all**." \
 	![Extract all](Images/Extract%20all.png)
 
 5. Click "Extract" to confirm. This should open a window with the extracted files in a new folder.
