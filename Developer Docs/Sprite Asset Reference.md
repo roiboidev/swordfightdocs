@@ -29,5 +29,6 @@ Full resolution character art can be imported with default settings. This means 
 - Pixels Per Unit set to **100**
 - Filter Mode set to **Trilinear**
 - Compression set to **High Quality**
+
 These can be tweaked as needed if the image looks weird. Note that a higher filter mode can lead to more blur and a higher compression can lead to discoloration, which is particularly noticeable on pixel art but not so much for high resolution sprites.
 ![Portrait Import](Images/Portrait%20Import.png)
