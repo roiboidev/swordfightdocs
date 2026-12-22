@@ -6,6 +6,3 @@
   - [FAQ](End-User%20Docs/FAQ.md)
 
 - Developer Docs
-
-  - [Page 2](page-2.md)
-  - [Page 3](page-3.md)
