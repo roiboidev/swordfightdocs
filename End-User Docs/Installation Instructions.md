@@ -1,3 +1,4 @@
+# Installation Instructions
 This guide has installation instructions for the following supported platforms:
 
 - [Windows](#Windows)
@@ -23,7 +24,7 @@ iOS installs are not supported, but you can still play the game in your browser.
 
 5. Click "Extract" to confirm. This should open a window with the extracted files in a new folder.
 
-6. In the new folder, to start the game open "**Swordfight.exe**".
+6. In the new folder, open "**Swordfight.exe**" to start the game.
 	![Swordfight dot exe](Images/Swordfight%20dot%20exe.png)
 
 ---
@@ -40,7 +41,7 @@ iOS installs are not supported, but you can still play the game in your browser.
 
 4. Open the zip file in your file explorer and extract it.
 
-5. With the new folder open, to start the game open the Swordfight!! X86_64 file.
+5. With the new folder open, open the Swordfight!! X86_64 file to start the game.
 
 ---
 ## Android
@@ -61,7 +62,7 @@ Note that installation on android is a little difficult and starting the game in
 	
 	If this does not work, you may need to attempt [Enabling APK Installs](#enabling-apk-installs).
 
-4. If you have developer mode already enabled, go to your **Files -> Downloads** and open the **swordfight-android.apk** file.
+4. If you have developer mode already enabled, go to your **Files -> Downloads** and open the **swordfight-android.apk** file to run the game.
 
 ### Enabling APK Installs
 

@@ -1,3 +1,4 @@
+# Conceptual Overview
 This document is intended for those who are familiar with the game but new to the development team. Welcome! By the end of reading this you should have a high-level overview for your specific task.
 # Topics
 
@@ -47,7 +48,3 @@ The weapon class is much like the character class in that it does not do much on
 Weapons as currently implemented receive two inputs.
 - Directional input, either through the mouse position or joystick
 - Start/End use calls, which represent the start and end of a click or joystick hold
-
-
-
-ineedtokeeptypingineedtoikepeytpinginl

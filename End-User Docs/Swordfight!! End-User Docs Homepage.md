@@ -1,3 +1,4 @@
+# Homepage
 Welcome to the **Swordfight!!** user documentation site!
 ## Sections
 

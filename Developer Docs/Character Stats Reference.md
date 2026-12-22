@@ -1,4 +1,5 @@
-The variables for the character class are as follows:
+# Character Stats Reference
+Descriptions and defaults of public variables in the character class.
 
 | Stat                         | Description                                                                                                                                                 | Default                               |
 | ---------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------- |

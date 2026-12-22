@@ -1,3 +1,4 @@
+# FAQ
 This page is for common questions and issues with downloading or playing Swordfight!!
 
 ---
