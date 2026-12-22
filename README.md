@@ -1,2 +1,3 @@
-# swordfightdocs
-End-user and Developer Docs for Swordfight!!
+# Headline
+
+> An awesome project.

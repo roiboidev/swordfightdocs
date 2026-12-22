@@ -10,7 +10,7 @@ No. You can play the game in your browser or click on "No thanks, take me to dow
 
 On PC, press **space** to dash in the direction you are currently moving.
 
-On mobile, either press the dash button or **swipe and let go** of the movement joystick. The sensitivity of the swipe dash can be adjusted in settings. A **higher value** makes it *more* likely to happen.
+On mobile, either press the dash button or **swipe and let go** of the movement joystick. The sensitivity of the swipe dash can be adjusted in settings. A higher value makes it *more* likely to happen.
 
 ---
 ### How do I run the game on iPhone?
@@ -19,9 +19,9 @@ Apple does not allow for downloading apps that are not from the App Store, but t
 
 For best results, disable **portrait orientation lock** to play the game in landscape view, close all other tabs for best performance, and enable the "**Hide Toolbar**" setting to play in fullscreen.
 
-![[iOS 1.png|642]]
+![642](Images/iOS%201.png)
 
-![[iOS 2.png|642]]
+![642](Images/iOS%202.png)
 
 Unfortunately, even with these steps it is still common that the game stops working. It is recommended to play on a supported device if possible.
 
@@ -39,4 +39,5 @@ This may have something to do with the game unsuccessfully attempting to reach t
 ---
 ### I'm having some other issue. How can I contact you?
 
-Leave a comment on the game, join the [Discord](https://discord.gg/DgMHsfBQxG "https://discord.gg/DgMHsfBQxG"), or send an email to studio_nineteen@outlook.com (we don't check this very often).
+Leave a comment on the game or join the [Discord](https://discord.gg/DgMHsfBQxG "https://discord.gg/DgMHsfBQxG").
+If you want to send us an email, our address is studio_nineteen@outlook.com, though we don't check this very often.
